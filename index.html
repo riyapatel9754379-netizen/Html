@@ -21,10 +21,11 @@ nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
 .btn.secondary{background:transparent;color:#e4bd6d;border:1px solid #d7ad58}
 section{padding:65px 8%;text-align:center}
 h2{color:#e4bd6d;margin-bottom:20px;font-size:30px}
-.cards,.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:30px;align-items:start}
 .card{padding:25px;background:#1b1914;border:1px solid #493a20;border-radius:9px}
 .card h3{color:#e4bd6d;margin-bottom:10px}
-.photo{height:230px;background:#27231a;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#c8ad79;border:1px solid #493a20}
+.photo{display:block;width:100%;height:auto;background:#27231a;border-radius:8px;border:1px solid #493a20}
 footer{padding:30px;text-align:center;background:#090909;color:#aaa;font-size:13px}
 .notice{font-size:13px;color:#aaa;margin-top:18px}
 @media(max-width:600px){nav{display:none}.hero{padding:75px 15px}section{padding:45px 6%}}
@@ -63,9 +64,11 @@ footer{padding:30px;text-align:center;background:#090909;color:#aaa;font-size:13
 <h2>Photography Gallery</h2>
 <p>Only upload photographs you own or have permission to publish.</p>
 <div class="gallery">
-<div class="photo">Photo 1</div>
-<div class="photo">Photo 2</div>
-<div class="photo">Photo 3</div>
+<img class="photo" src="images/gallery-1.jpg" alt="Portrait in an ivory sari" width="900" height="1600" loading="lazy" decoding="async">
+<img class="photo" src="images/gallery-2.jpg" alt="Portrait in a white dress at a café" width="899" height="1600" loading="lazy" decoding="async">
+<img class="photo" src="images/gallery-3.jpg" alt="Mirror portrait in a floral dress" width="901" height="1600" loading="lazy" decoding="async">
+<img class="photo" src="images/gallery-4.jpg" alt="Mirror portrait in a black top and patterned skirt" width="900" height="1600" loading="lazy" decoding="async">
+<img class="photo" src="images/gallery-5.jpg" alt="Portrait in a patterned dress with a black cardigan" width="900" height="1600" loading="lazy" decoding="async">
 </div>
 </section>
 
